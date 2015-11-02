@@ -5,7 +5,7 @@
  * Users have an embedded Google Maps window with search bar to use for locating picture
    * Maybe use https://snazzymaps.com/explore?color=black to make it look nice
  * Maybe allow users to "tag" images, with tags such as "mountains", "water", "beach", "forest", etc.
- * Discussion of algorithm for choosing picture to show each user to classify
+ * [[Discussion of algorithm for|Algorithm-for-choosing-image-to-ask-user-to-classify]] choosing picture to show each user to classify
 * Browsing
  * Automatically zoom around the world, showing cool pictures
  * Show most favorited pictures
