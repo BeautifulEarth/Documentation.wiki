@@ -6,13 +6,12 @@
    * Maybe use https://snazzymaps.com/explore?color=black to make it look nice
  * Maybe allow users to "tag" images, with tags such as "mountains", "water", "beach", "forest", etc.
  * Discussion of algorithm for choosing picture to show each user to classify
+* Browsing
+ * Automatically zoom around the world, showing cool pictures
+ * Show most favorited pictures
+ * Show pictures related to ones the user has favorited (similar location and tags)
 * Favoriting 
  * Users can log in
  * Users can save/ favorite pictures they like 
  * Saved photos can be viewed by locations
  * Maybe recommend pictures based on favorited pictures
-* Browsing
- * Automatically zoom around the world, showing cool pictures
- * Show most favorited pictures
- * Show pictures related to ones the user has favorited (similar location and tags)
- *
