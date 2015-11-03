@@ -3,7 +3,7 @@
 * Classification
  * Users are shown title and image
  * Users have an embedded Google Maps window with search bar to use for locating picture
-   * Perhaps using [GeoComplete](http://ubilabs.github.io/geocomplete/examples/map.html}
+   * Perhaps using [GeoComplete](http://ubilabs.github.io/geocomplete/examples/map.html)
    * Maybe use [Snazzy Maps](https://snazzymaps.com/explore?color=black) to make it look nice
  * Maybe allow users to "tag" images, with tags such as "mountains", "water", "beach", "forest", etc.
  * [[Discussion of algorithm|Algorithm-for-choosing-image-to-ask-user-to-classify]] for choosing picture to show each user to classify
