@@ -9,3 +9,12 @@ Proposal 1:
   * A malicious user could still circumvent this by creating a server that serves a specific image _only_ when the requestor's IP matches that of our server, thereby serving acceptable content to our server and malicious content to the end user.
 * Alternatively or additionally, the server could automatically delete an image if it has received enough unique messages saying the image does not match
    * This may not work if a particular image is not often viewed, and therefore not often checked on the frontend.
+
+Rebuttal
+* I think we would have to use something like [crypto-js](https://github.com/brix/crypto-js)
+* This would add to app size, I think their may be [simpler ways](http://stackoverflow.com/questions/18837735/check-if-image-exists-on-server-using-javascript) to check for the image existing
+* If an image fails to match MD5 or other method, it doesn't necisarily mean the image doesn't exist anymore, simply means a client had trouble loading it, or could mean the source server is temporarily unavailable.
+
+Proposal 2
+* User flagged
+* We probably will want 'flagging' for other reasons like _inappropriate_ or _not an earth photo_ we could have an option built in with such functionality to flag an image for removal for reason _no longer exists / won't load_
