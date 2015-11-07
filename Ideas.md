@@ -24,3 +24,6 @@
  * Submit upvotes that go back to reddit
  * Pull or sync photos the subreddit that the user has upvoted
    * This could lead to an 'auto-populated' BeutifulEarth for those that have been using the subreddit and been already upvoting.
+* Related
+ * [Flickr](https://www.flickr.com/map)
+ * [Panoramio](http://www.panoramio.com/map)
